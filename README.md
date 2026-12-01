@@ -55,5 +55,7 @@ npm run dev                 # http://localhost:3000, then tap "Nutritionist demo
    - Supabase > Authentication > URL Configuration: Site URL = your web address; add `https://<your-site>/auth/callback`
      to Redirect URLs.
 3. **Vercel**: import this repo, add the variables from `.env.example`, deploy.
+4. **Updates**: Vercel builds the `app-mvp` branch. Every push to it goes live in about a minute, no merge needed.
+   On the free Hobby plan, commits must be authored by the Vercel account owner (Bhagya-Shah) or the build is blocked.
 
 Clients never need email, so Supabase's email limits don't matter for them.
